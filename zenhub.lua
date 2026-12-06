@@ -6,7 +6,7 @@ local RunService = game:GetService("RunService")
 
 local LocalPlayer = Players.LocalPlayer
 local DISCORD_LINK = "https://discord.gg/qycypeyTDG"
-local GET_KEY_LINK = "https://sitetop.net/j1uqBs"
+local GET_KEY_LINK = "https://layma.net/XrZjd1FdJ"
 local REQUIRED_KEY = "-AZHLAM-FREE-FJNK7A28-"
 
 local KEY_DURATION_SECONDS = 15 * 3600 -- 15 tiếng
@@ -14,7 +14,7 @@ local SESSION_FILE = "AzhLam_KeySession_v1.json"
 
 local function runMainScript()
 	-- Gắn code chính của hub vào đây, ví dụ:
-	-- loadstring(game:HttpGet("LINK_SCRIPT_CHINH"))()
+	loadstring(game:HttpGet("https://www.zenhubdev.cv/api/loader/bloxfruitmainhub"))()
 end
 
 local function hasFileApi()
